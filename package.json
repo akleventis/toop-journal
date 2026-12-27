@@ -12,7 +12,7 @@
     "package": "npm run build:assets && bunx electrobun build --env=stable"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.850.0"
+    "@aws-sdk/client-s3": "3.1197.0"
   },
   "devDependencies": {
     "@types/bun": "latest",
